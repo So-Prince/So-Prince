@@ -1,160 +1,45 @@
+# Hi, I'm Prince Ofuru Solomon
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=26&duration=3000&color=36BCF7&center=true&vCenter=true&width=900&lines=Prince+O.+%7C+Software+Engineer;HealthTech+%7C+EdTech+%7C+AI+Systems;Tech+Educator+%7C+Data+Analyst+&7C+Community+Builder;Building+Systems+That+Scale;@so-prince" />
-</p>
+**Backend-focused Software Developer | Python • Go • FastAPI • Django • SQL**
 
-# 👋 Hi, I'm Prince O. S. (@So-prince)
+I build practical software solutions with an interest in backend systems, API development, database design, and reliable application architecture.
 
-🚀 **Software Developer | Tech Educator | Clinical Physiologist | Community Builder | Data Analyst**  
-🌍 Nigeria  
-💡 Building scalable systems at the intersection of **HealthTech, EdTech, AI, and Community Development**
+My background spans healthcare, technology, research, and education. I enjoy applying structured problem-solving to real-world challenges and continuously improving how I design, build, test, and document software.
 
----
+## Technical Skills
 
-## 🧠 Professional Summary
+- **Languages:** Python, Go, JavaScript, SQL
+- **Backend:** FastAPI, Django, REST API development
+- **Frontend:** HTML, CSS, JavaScript
+- **Data:** SQL, JSON, Pandas, NumPy
+- **Tools:** Git, GitHub, Linux (Ubuntu), VS Code
 
-I am a multidisciplinary professional integrating **healthcare, software engineering, education, and AI** to solve real-world problems.  
-My work spans hospitals, classrooms, communities, and codebases — driven by **impact, structure, and sustainability**.
+## Selected Projects
 
-> I don’t just write code — I build systems.
+| Project | Description | Technologies |
+|---|---|---|
+| [Go Reloaded](https://github.com/So-Prince/go-reloaded) | A command-line text-processing tool that applies transformations and formatting rules to input files. | Go |
+| [Library Management System](https://github.com/So-Prince/Library_Management_System) | A command-line application for managing books, borrowing, returns, and availability with JSON-based persistence. | Python, JSON |
+| [Expense Tracker](https://github.com/So-Prince/Expense_Tracker) | A command-line expense tracker with category-based summaries and JSON file storage. | Python, JSON |
+| [Trivia Game](https://github.com/So-Prince/Trivia_Game) | A programming project focused on interactive quiz/game logic. | Python |
 
----
+## Currently Building
 
-## 🛠️ Tech Stack
+**AleDoc** — a healthcare workflow prototype focused on improving coordination across healthcare services. The project is being developed with a Python/FastAPI backend and a modern web frontend.
 
-### Languages
-- Java ☕  
-- Go (Golang)  
-- Python  
-- JavaScript  
-- MySQL
-- Excel
-  
-### Tools & Systems
-- Git & GitHub  
-- Linux (Ubuntu)  
-- REST APIs  
-- Docker (learning)  
-- CLI Systems  
+## What I'm Working On
 
-### Domains
-- HealthTech  
-- EdTech  
-- AI Systems
-- Data Analytics  
-- Backend Engineering  
-- Community Technology  
-- Automation Systems  
+- Building and documenting REST APIs.
+- Improving backend architecture and database design.
+- Writing automated tests and handling edge cases.
+- Developing practical applications with Python and Go.
+- Strengthening software engineering practices through project-based learning.
+
+## Connect
+
+- **LinkedIn:** [Prince Ofuru Solomon](https://linkedin.com/in/prince-ofuru-solomon)
+- **GitHub:** [@So-Prince](https://github.com/So-Prince)
 
 ---
 
-## 🎯 Current Focus
-
-- Software engineering mastery  
-- AI for education systems  
-- HealthTech infrastructure  
-- Digital literacy platforms  
-- Community tech empowerment  
-- Open-source contribution  
-
----
-
-## 📌 Engineering Philosophy
-
-- Clean architecture  
-- Modular systems  
-- Scalability-first design  
-- Logic before tools  
-- Systems thinking  
-- Sustainable engineering  
-
----
-
-## 🧬 Engineering Identity
-
-- Systems Thinker  
-- Backend Engineer  
-- HealthTech Developer  
-- AI Engineer  
-- Tech Educator  
-- Community Technologist  
-- Infrastructure Builder  
-
----
-
-
-
-## 🌍 Community Impact
-
-* School adoption programs
-* Digital literacy training
-* CBT/Computer-based test education
-* AI awareness campaigns
-* Career guidance in tech
-* Youth tech empowerment
-
----
-
-## 🤝 Collaboration Interests
-
-* Open-source projects
-* HealthTech platforms
-* AI systems
-* Education platforms
-* Backend systems
-* Social impact tech
-* Developer tools
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=so-prince&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=so-prince&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=so-prince&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🧰 Tech Stack Icons
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,go,python,js,linux,docker,git,github,postgres,mysql,html,css" />
-</p>
-
----
-
-## 📫 Connect With Me
-
-* GitHub: [https://github.com/so-prince](https://github.com/so-prince)
-* LinkedIn: [Prince Ofuru](https://linkedin.com/in/prince-ofuru-solomon-a503932a8)
-* Email: [connect with me](mailto:ofurusolomon2000@gmail.com)
-
----
-
-## 👁️ Profile Views
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=so-prince&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
-
----
-
-## 🧱 Core Principle
-
-**Systems > Tools**
-**Structure > Noise**
-**Impact > Popularity**
-**Legacy > Attention**
-
----
-
-> *“Build systems that outlive you.”*
-
+I value readable code, clear documentation, thoughtful problem-solving, and software that addresses real needs.
