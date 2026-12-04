@@ -1,6 +1,6 @@
 # Hi, I'm Prince Ofuru Solomon
 
-**Backend-focused Software Developer | Python • Go • FastAPI • Django • SQL**
+**Backend-focused Software Developer | Python • Go • FastAPI • SQL**
 
 I build backend applications and practical software tools, with a focus on API development, data persistence, input validation, and maintainable code.
 
